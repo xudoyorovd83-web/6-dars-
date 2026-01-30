@@ -70,7 +70,7 @@ const app = http.createServer((req, res) => {
                 }))
             }
 
-            const users = read_file("auth.json")
+            const users = read_file("hodimlar.json")
             const foundedUser = users.find((item) => item.email === email)
             if (!foundedUser) {
                 res.writeHead(401, option)
